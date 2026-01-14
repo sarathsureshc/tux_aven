@@ -51,7 +51,7 @@ const Navbar = () => {
             <img
               src="/logos/logo-with-text.png"
               alt="TUXAVEN"
-              className="h-12 md:h-16 w-auto hidden sm:block"
+              className="h-12 md:h-56 w-auto hidden sm:block"
             />
             <img
               src="/logos/logo-only.png"

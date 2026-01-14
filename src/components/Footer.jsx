@@ -10,7 +10,7 @@ const Footer = () => {
             <img
               src="/logos/logo-with-text.png"
               alt="TUXAVEN"
-              className="h-12 w-auto"
+              className="h-56 w-auto"
             />
             <p className="text-muted-grey text-base">
               Exclusively for you
